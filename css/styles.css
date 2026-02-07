@@ -404,11 +404,6 @@ a:hover {
     padding: var(--spacing-lg);
 }
 
-.feature-icon {
-    font-size: 3rem;
-    margin-bottom: var(--spacing-sm);
-    color: var(--primary-color);
-}
 
 .feature-card h3 {
     margin-bottom: var(--spacing-sm);
@@ -672,17 +667,6 @@ a:hover {
     gap: var(--spacing-md);
 }
 
-.success-icon {
-    width: 80px;
-    height: 80px;
-    background-color: var(--success-color);
-    color: white;
-    font-size: 3rem;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-}
 
 /* ============================================
    PRIVACY NOTICE / CONTENT PAGES

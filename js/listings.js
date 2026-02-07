@@ -201,7 +201,7 @@ function createCarCard(car) {
                 <h3>${car.make} ${car.model}</h3>
                 <p class="car-meta">${car.year} • ${car.mileage.toLocaleString()} km • ${car.fuelType}</p>
                 <p class="car-price">${formatKES(car.price)}</p>
-                <p class="car-location">📍 ${car.location}</p>
+                <p class="car-location">${car.location}</p>
                 <button onclick="viewCarDetails(${car.id})" class="btn btn-secondary btn-block">View Details</button>
             </div>
         </div>

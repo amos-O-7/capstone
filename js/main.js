@@ -87,7 +87,7 @@ function acceptCookies() {
     setCookie('autohub_cookie_consent', 'accepted', 365);
     const banner = document.getElementById('cookieConsent');
     if (banner) {
-        banner.style.display = 'none';
+        banner.classList.add('hidden');
     }
     console.log('Cookie consent accepted');
 }
@@ -101,6 +101,8 @@ function checkCookieConsent() {
 
     if (!consent && banner) {
         banner.classList.remove('hidden');
+    } else if (consent && banner) {
+        banner.classList.add('hidden');
     }
 }
 
