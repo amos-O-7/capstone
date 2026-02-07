@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse all available vehicles on AutoHub Kenya">
+    <title>Browse Cars - AutoHub Kenya</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🚗 AutoHub Kenya</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="listings.html" class="active">Browse Cars</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="privacy-notice.html">Privacy</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Browse Available Vehicles</h1>
+            <p>Find your perfect car from our extensive collection</p>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters-bar">
+                <input type="text" id="searchInput" placeholder="Search by make or model..." class="filter-input">
+
+                <select id="makeFilter" class="filter-select">
+                    <option value="">All Makes</option>
+                    <option value="Toyota">Toyota</option>
+                    <option value="Honda">Honda</option>
+                    <option value="Nissan">Nissan</option>
+                    <option value="Subaru">Subaru</option>
+                    <option value="Mazda">Mazda</option>
+                    <option value="Mercedes-Benz">Mercedes-Benz</option>
+                    <option value="BMW">BMW</option>
+                    <option value="Volkswagen">Volkswagen</option>
+                </select>
+
+                <select id="priceFilter" class="filter-select">
+                    <option value="">All Prices</option>
+                    <option value="0-500000">Under KSh 500K</option>
+                    <option value="500000-1000000">KSh 500K - 1M</option>
+                    <option value="1000000-2000000">KSh 1M - 2M</option>
+                    <option value="2000000-5000000">KSh 2M - 5M</option>
+                    <option value="5000000+">Above KSh 5M</option>
+                </select>
+
+                <select id="yearFilter" class="filter-select">
+                    <option value="">All Years</option>
+                    <option value="2023-2024">2023-2024</option>
+                    <option value="2020-2022">2020-2022</option>
+                    <option value="2017-2019">2017-2019</option>
+                    <option value="2014-2016">2014-2016</option>
+                    <option value="2010-2013">2010-2013</option>
+                </select>
+
+                <button id="resetFilters" class="btn btn-secondary">Reset</button>
+            </div>
+
+            <div class="results-info">
+                <p><span id="resultCount">15</span> vehicles found</p>
+                <select id="sortFilter" class="filter-select-small">
+                    <option value="newest">Newest First</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="year-new">Year: Newest</option>
+                    <option value="year-old">Year: Oldest</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Listings Grid -->
+    <section class="listings-section">
+        <div class="container">
+            <div id="carListings" class="car-grid">
+                <!-- Cars will be dynamically loaded here by JavaScript -->
+            </div>
+
+            <div id="noResults" class="no-results hidden">
+                <p>No vehicles found matching your criteria. Please try different filters.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoHub Kenya</h3>
+                    <p>Your trusted online marketplace for quality vehicles in Kenya.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="listings.html">Browse Cars</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-notice.html">Privacy Notice</a></li>
+                        <li><a href="privacy-notice.html#terms">Terms of Service</a></li>
+                        <li><a href="privacy-notice.html#data-protection">Data Protection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📧 info@autohubkenya.co.ke</p>
+                    <p>📞 +254 700 000 000</p>
+                    <p>📍 Nairobi, Kenya</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AutoHub Kenya. All rights reserved. | Compliant with Kenya's Data Protection Act (2019)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/listings.js"></script>
+</body>
+</html>

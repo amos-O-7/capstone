@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AutoHub Kenya - Your trusted online marketplace for quality vehicles in Kenya">
+    <title>AutoHub Kenya - Find Your Perfect Car</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Cookie Consent Banner -->
+    <div id="cookieConsent" class="cookie-consent hidden">
+        <div class="cookie-content">
+            <p>We use cookies to enhance your experience and remember your preferences. By continuing to use this site, you accept our use of cookies in accordance with Kenya's Data Protection Act (2019). <a href="privacy-notice.html">Learn more</a></p>
+            <button onclick="acceptCookies()" class="btn btn-primary">Accept</button>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🚗 AutoHub Kenya</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="listings.html">Browse Cars</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="privacy-notice.html">Privacy</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Find Your Perfect Car</h1>
+            <p class="hero-subtitle">Browse thousands of quality vehicles across Kenya</p>
+            <div class="hero-buttons">
+                <a href="listings.html" class="btn btn-primary">Browse Cars</a>
+                <a href="register.html" class="btn btn-secondary">Sell Your Car</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Search -->
+    <section class="quick-search">
+        <div class="container">
+            <form class="search-form" onsubmit="event.preventDefault(); window.location.href='listings.html';">
+                <input type="text" placeholder="Search by make or model..." class="search-input">
+                <select class="search-select">
+                    <option value="">All Prices</option>
+                    <option value="0-500000">Under KSh 500,000</option>
+                    <option value="500000-1000000">KSh 500K - 1M</option>
+                    <option value="1000000-2000000">KSh 1M - 2M</option>
+                    <option value="2000000+">Above KSh 2M</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Search</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Featured Cars -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Vehicles</h2>
+            <p class="section-subtitle">Check out our handpicked selection</p>
+
+            <div class="car-grid">
+                <!-- Car Card 1 -->
+                <div class="car-card">
+                    <div class="car-image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="placeholder-text">Toyota Land Cruiser</span>
+                    </div>
+                    <div class="car-details">
+                        <h3>Toyota Land Cruiser V8</h3>
+                        <p class="car-meta">2020 • 45,000 km • Diesel</p>
+                        <p class="car-price">KSh 8,500,000</p>
+                        <p class="car-location">📍 Nairobi</p>
+                        <a href="listings.html" class="btn btn-secondary btn-block">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Car Card 2 -->
+                <div class="car-card">
+                    <div class="car-image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="placeholder-text">Honda Fit</span>
+                    </div>
+                    <div class="car-details">
+                        <h3>Honda Fit Hybrid</h3>
+                        <p class="car-meta">2018 • 62,000 km • Hybrid</p>
+                        <p class="car-price">KSh 1,200,000</p>
+                        <p class="car-location">📍 Mombasa</p>
+                        <a href="listings.html" class="btn btn-secondary btn-block">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Car Card 3 -->
+                <div class="car-card">
+                    <div class="car-image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="placeholder-text">Nissan X-Trail</span>
+                    </div>
+                    <div class="car-details">
+                        <h3>Nissan X-Trail</h3>
+                        <p class="car-meta">2019 • 38,000 km • Petrol</p>
+                        <p class="car-price">KSh 2,800,000</p>
+                        <p class="car-location">📍 Kisumu</p>
+                        <a href="listings.html" class="btn btn-secondary btn-block">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Car Card 4 -->
+                <div class="car-card">
+                    <div class="car-image-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <span class="placeholder-text">Subaru Impreza</span>
+                    </div>
+                    <div class="car-details">
+                        <h3>Subaru Impreza</h3>
+                        <p class="car-meta">2017 • 55,000 km • Petrol</p>
+                        <p class="car-price">KSh 1,650,000</p>
+                        <p class="car-location">📍 Nakuru</p>
+                        <a href="listings.html" class="btn btn-secondary btn-block">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Car Card 5 -->
+                <div class="car-card">
+                    <div class="car-image-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <span class="placeholder-text">Mazda Demio</span>
+                    </div>
+                    <div class="car-details">
+                        <h3>Mazda Demio</h3>
+                        <p class="car-meta">2016 • 70,000 km • Petrol</p>
+                        <p class="car-price">KSh 950,000</p>
+                        <p class="car-location">📍 Eldoret</p>
+                        <a href="listings.html" class="btn btn-secondary btn-block">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Car Card 6 -->
+                <div class="car-card">
+                    <div class="car-image-placeholder" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <span class="placeholder-text">Mercedes-Benz C-Class</span>
+                    </div>
+                    <div class="car-details">
+                        <h3>Mercedes-Benz C-Class</h3>
+                        <p class="car-meta">2021 • 28,000 km • Diesel</p>
+                        <p class="car-price">KSh 6,200,000</p>
+                        <p class="car-location">📍 Nairobi</p>
+                        <a href="listings.html" class="btn btn-secondary btn-block">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center" style="margin-top: 2rem;">
+                <a href="listings.html" class="btn btn-primary">View All Listings</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose AutoHub Kenya?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">✓</div>
+                    <h3>Verified Listings</h3>
+                    <p>All vehicles are inspected and verified before listing</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure & Private</h3>
+                    <p>Your data is protected under Kenya's Data Protection Act (2019)</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Trusted Platform</h3>
+                    <p>Connecting buyers and sellers across Kenya since 2024</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoHub Kenya</h3>
+                    <p>Your trusted online marketplace for quality vehicles in Kenya.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="listings.html">Browse Cars</a></li>
+                        <li><a href="register.html">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-notice.html">Privacy Notice</a></li>
+                        <li><a href="privacy-notice.html#terms">Terms of Service</a></li>
+                        <li><a href="privacy-notice.html#data-protection">Data Protection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📧 info@autohubkenya.co.ke</p>
+                    <p>📞 +254 700 000 000</p>
+                    <p>📍 Nairobi, Kenya</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AutoHub Kenya. All rights reserved. | Compliant with Kenya's Data Protection Act (2019)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
